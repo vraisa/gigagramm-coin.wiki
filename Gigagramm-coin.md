@@ -1,0 +1,2 @@
+Welcome to the gigagramm-coin wiki!
+I’m co-creator of gigagramm applycation and gigagramm survey app , it’s planned for optimization of telephone bills-it will be the application, where you can resive some revards in gigagramm coins , depending on time you spent watching different apps like Instagram.you can exchange the coins for another crypto or pay your telephone bill with it.![It’s in progect yet,made the idea yesterday ](https://www.instagram.com/p/CBgjgvNHUoc/?igshid=wxdyye3l3dwb)
